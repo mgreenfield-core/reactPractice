@@ -1,0 +1,79 @@
+.preview {
+  position: sticky;
+  top: 1.5rem;
+}
+
+.preview > h2 {
+  margin-bottom: 0.75rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+  font-weight: 650;
+}
+
+.resume {
+  min-height: 29rem;
+  padding: clamp(1.25rem, 5vw, 3.25rem);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--accent);
+  background: #fff;
+  box-shadow: 0 12px 32px #26322f0d;
+  overflow-wrap: anywhere;
+}
+
+.resume-header {
+  padding-bottom: 1.25rem;
+}
+
+.resume-header h3 {
+  font: 400 clamp(2rem, 5vw, 3.375rem) / 1.1 var(--display-font);
+  letter-spacing: -0.04em;
+}
+
+.contact-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 1rem;
+  margin-top: 0.6rem;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.resume-section {
+  padding: 1.2rem 0;
+  border-top: 1px solid var(--line);
+  line-height: 1.55;
+}
+
+.resume-section h4 {
+  margin-bottom: 0.65rem;
+  color: var(--accent);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.085em;
+  text-transform: uppercase;
+}
+
+.entry-title {
+  font-weight: 650;
+}
+
+.entry-date,
+.empty-section {
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+.entry-date,
+.responsibilities {
+  margin-top: 0.4rem;
+}
+
+.responsibilities {
+  white-space: pre-wrap;
+}
+
+@media (max-width: 50rem) {
+  .preview {
+    position: static;
+  }
+}

@@ -1,0 +1,76 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #26322f;
+  background: #f6f4ef;
+  font-synthesis: none;
+  --muted: #52635d;
+  --accent: #225549;
+  --line: #d9e0d9;
+  --display-font: Georgia, 'Times New Roman', serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+p {
+  margin: 0;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.cv-builder {
+  width: min(100% - 2rem, 74rem);
+  margin: 0 auto;
+  padding: clamp(2rem, 6vw, 4.5rem) 0;
+}
+
+.page-header {
+  margin-bottom: clamp(1.5rem, 4vw, 2.75rem);
+}
+
+.page-header h1 {
+  font: 400 clamp(3rem, 7vw, 5rem) / 1 var(--display-font);
+  letter-spacing: -0.06em;
+}
+
+.page-header p {
+  margin-top: 0.75rem;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.workspace {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  align-items: start;
+  gap: clamp(1.25rem, 4vw, 3rem);
+}
+
+.editor {
+  display: grid;
+  gap: 1rem;
+}
+
+@media (max-width: 50rem) {
+  .workspace {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
